@@ -1,19 +1,20 @@
+![Oomny · De digitale gemeente](https://raw.githubusercontent.com/oomny-nl/.github/main/profile/assets/cover.nl.svg)
+
 # Wie mag namens jou handelen?
 
 [Read in English](https://github.com/oomny-nl) · [Oomny](https://www.oomny.nl)
 
-Een medewerker vraagt een AI-assistent om een dossier bij te werken. De werkplek krijgt
-een risicomelding. De medewerker is nog ingelogd. **Mag de assistent de volgende notitie opslaan?**
+Een medewerker geeft een AI-assistent toegang tot een dossier. Dan verandert het risico van de werkplek. **Mag de assistent nog een notitie opslaan?**
+
+[**Volg de negen stappen van de digitale gemeente**](https://github.com/oomny-nl/identity-2027/blob/main/README.nl.md) · [Bekijk de dossierdemo · 64 s](https://github.com/oomny-nl/identity-2027/blob/main/walkthroughs/identity-dynamic.nl.mp4)
 
 [![Een assistent probeert na een risicomelding een notitie op te slaan](https://raw.githubusercontent.com/oomny-nl/identity-dynamic/main/walkthrough.nl.gif)](https://github.com/oomny-nl/identity-dynamic/blob/main/README.nl.md)
-
-[**Volg de negen stappen van de digitale gemeente →**](https://github.com/oomny-nl/identity-2027/blob/main/README.nl.md)
 
 Acht demo’s volgen een fictieve gemeente van indiensttreding tot vertrek.
 In de [voorbeeldrun](https://github.com/oomny-nl/identity-2027/blob/main/evidence/local.json)
 gaven vijf demo’s 19 keer toegang en weigerden die 18 keer. Drie agentprojecten voerden hun eigen controles uit.
 
-### Begin met een vraag
+## Begin met een vraag
 
 | Wat wil je toetsen? | Bekijk de demo | Techniek |
 | --- | --- | --- |
@@ -26,7 +27,7 @@ gaven vijf demo’s 19 keer toegang en weigerden die 18 keer. Drie agentprojecte
 | Hoe herstel je toegang na verlies van een apparaat? | [Passkeys](https://github.com/oomny-nl/identity-passkeys/blob/main/README.nl.md) | WebAuthn, Chromium |
 | Is het recht echt weg in het doelsysteem? | [Intrekking controleren](https://github.com/oomny-nl/identity-control/blob/main/README.nl.md) | SQLite, OpenFGA |
 
-### Probeer de eerste casus
+## Probeer de eerste casus
 
 Gebruik Git, Make en Docker Compose. De standaardscenario’s werken zonder cloudaccount of betaald model.
 

@@ -1,19 +1,20 @@
+![Oomny · The digital municipality](https://raw.githubusercontent.com/oomny-nl/.github/main/profile/assets/cover.en.svg)
+
 # Who can act on your behalf?
 
 [Lees in het Nederlands](https://github.com/oomny-nl/.github/blob/main/profile/README.nl.md) · [Oomny](https://www.oomny.nl)
 
-A caseworker asks an AI assistant to update a file. The device becomes untrusted.
-The caseworker is still signed in. **Can the assistant save the next note?**
+A caseworker gives an AI assistant access to a file. Then the device risk changes. **Can the assistant still save a note?**
+
+[**Follow the nine steps of the digital municipality**](https://github.com/oomny-nl/identity-2027) · [Watch the case demo · 64 s](https://github.com/oomny-nl/identity-2027/blob/main/walkthroughs/identity-dynamic.en.mp4)
 
 [![An AI assistant tries to save a case note after a risk change](https://raw.githubusercontent.com/oomny-nl/identity-dynamic/main/walkthrough.en.gif)](https://github.com/oomny-nl/identity-dynamic)
-
-[**Follow the nine steps of the digital municipality →**](https://github.com/oomny-nl/identity-2027)
 
 Eight labs follow a fictional public service from a new hire's first day to their last.
 The [sample run](https://github.com/oomny-nl/identity-2027/blob/main/evidence/local.json)
 records 19 grants and 18 refusals across five labs. Three agent projects run their own checks.
 
-### Start with a question
+## Start with a question
 
 | What do you need to verify? | Run the lab | Main components |
 | --- | --- | --- |
@@ -26,7 +27,7 @@ records 19 grants and 18 refusals across five labs. Three agent projects run the
 | Can someone recover from a lost device? | [Passkeys](https://github.com/oomny-nl/identity-passkeys) | WebAuthn, Chromium |
 | Has the target actually removed access? | [Revocation checks](https://github.com/oomny-nl/identity-control) | SQLite, OpenFGA |
 
-### Try the first case
+## Try the first case
 
 Use Git, Make and Docker Compose. The default scenarios need no cloud account or paid model.
 
