@@ -1,8 +1,9 @@
-![Oomny · The digital municipality](https://raw.githubusercontent.com/oomny-nl/.github/main/profile/assets/cover.en.svg)
+![Lindevoort · The digital municipality](https://raw.githubusercontent.com/oomny-nl/.github/main/profile/assets/cover.en.svg)
+![AI illustration of a caseworker at a municipal service desk](https://raw.githubusercontent.com/oomny-nl/.github/main/profile/assets/office.jpg)
 
-# Who can act on your behalf?
+# Who can act on a caseworker’s behalf?
 
-[Lees in het Nederlands](https://github.com/oomny-nl/.github/blob/main/profile/README.nl.md) · [Oomny](https://www.oomny.nl)
+[Lees in het Nederlands](https://github.com/oomny-nl/.github/blob/main/profile/README.nl.md)
 
 A caseworker gives an AI assistant access to a file. Then the device risk changes. **Can the assistant still save a note?**
 
@@ -14,7 +15,7 @@ Eight labs follow a fictional public service from a new hire's first day to thei
 The [sample run](https://github.com/oomny-nl/identity-2027/blob/main/evidence/local.json)
 records 19 grants and 18 refusals across five labs. Three agent projects run their own checks.
 
-## Start with a question
+## Questions about access
 
 | What do you need to verify? | Run the lab | Main components |
 | --- | --- | --- |
@@ -46,4 +47,4 @@ If you want to find a lab again, **star its repository**. To help improve it,
 [share a reproducible result](https://github.com/oomny-nl/.github/blob/main/CONTRIBUTING.md).
 
 Michael Owen Meijer builds identity systems and AI agents for government and cloud services.
-[LinkedIn](https://www.linkedin.com/in/momeijer) · [Report a security concern privately](https://github.com/oomny-nl/.github/blob/main/SECURITY.md)
+[Oomny](https://www.oomny.nl) · [LinkedIn](https://www.linkedin.com/in/momeijer) · [Report a security concern privately](https://github.com/oomny-nl/.github/blob/main/SECURITY.md)

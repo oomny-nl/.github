@@ -1,0 +1,14 @@
+{
+  "created": "2026-12-15T16:21:54+00:00",
+  "image": "office.jpg",
+  "sha256": "cafdf47911a8e7951db84595eade739472ff0602c0611321da41530a0d6e65c5",
+  "width": 2172,
+  "height": 724,
+  "route": "codex",
+  "model": "image_gen",
+  "prompt": "Ultra-wide 3:1 editorial photograph for a public information page about digital services at a fictional Dutch municipal office. Realistic documentary photography, candid, contemporary, optimistic but restrained. On the RIGHT two thirds an adult municipal employee with medium brown skin and an understated mid-blue knit sleeve at a light oak counter is using a slim open dark grey laptop. Only their forearms and anatomically natural hands are visible, fingers resting naturally on the keyboard, viewed from the side slightly from above, focus on those hands and the device. At the extreme right a softly blurred partial shoulder. The laptop display is seen at a shallow angle, defocused, no readable content. In the background, out of focus, tall windows, diffuse Dutch daylight, an indistinct person in a pale shirt at another counter and a little greenery. On the LEFT third a softly blurred airy office interior with no significant foreground objects. Place the hand on the keyboard at horizontal 65%, vertical 54%, near middle height to crop to a very wide panoramic header. Balanced exposure, subtle film grain, genuine textures, no filters, restrained blue and honey tones. No text, graphics, seals, flags, logos, holograms, identifying information or borders. Just the photograph.",
+  "keep": "Fictional situation, wide framing, no logos or personal data.",
+  "refs": [],
+  "cost_usd": null,
+  "notes": "First-party Oomny demo artwork. JPEG export only."
+}
