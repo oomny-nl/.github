@@ -1,3 +1,5 @@
-# .github
+# Oomny community
 
-Profiel en standaard community-bestanden (zoals SECURITY.md) voor de organisatie Oomny B.V. op GitHub.
+[English profile](profile/README.md) · [Nederlands profiel](profile/README.nl.md)
+
+[Contributing](CONTRIBUTING.md) · [Bijdragen](CONTRIBUTING.nl.md) · [Security / Beveiliging](SECURITY.md)

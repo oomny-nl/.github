@@ -1,31 +1,48 @@
-# Identity engineering for public services and cloud platforms
+# Who can act on your behalf?
 
-[Nederlands](README.nl.md)
+[Lees in het Nederlands](https://github.com/oomny-nl/.github/blob/main/profile/README.nl.md) · [Oomny](https://www.oomny.nl)
 
-When an AI assistant opens a case, who authorised it? What changes if the caseworker moves to
-another team? These labs use synthetic municipal records to make each decision visible.
+A caseworker asks an AI assistant to update a file. The device becomes untrusted.
+The caseworker is still signed in. **Can the assistant save the next note?**
 
-## The digital municipality
+[![An AI assistant tries to save a case note after a risk change](https://raw.githubusercontent.com/oomny-nl/identity-dynamic/main/walkthrough.en.gif)](https://github.com/oomny-nl/identity-dynamic)
 
-[Explore all eight labs](https://github.com/oomny-nl/identity-2027) in English or Dutch.
-The nine-step case follows a new employee, an agent and a reporting job from enrolment to
-offboarding. It also checks passkey recovery, temporary access and the time between a
-revocation decision and the target system's refusal.
+[**Follow the nine steps of the digital municipality →**](https://github.com/oomny-nl/identity-2027)
 
-## Run a case locally
+Eight labs follow a fictional public service from a new hire's first day to their last.
+The [sample run](https://github.com/oomny-nl/identity-2027/blob/main/evidence/local.json)
+records 19 grants and 18 refusals across five labs. Three agent projects run their own checks.
 
-| Question | Working example | What to look for |
+### Start with a question
+
+| What do you need to verify? | Run the lab | Main components |
 | --- | --- | --- |
-| Who can delegate a case? | [Agent delegation](https://github.com/oomny-nl/agent-mandaat) | A new decision for every tool call, with Keycloak, OAuth and MCP |
-| Who is responsible when a team changes? | [Agent lifecycle](https://github.com/oomny-nl/agent-levenscyclus) | SCIM changes, OpenFGA checks and the next request after departure |
-| How can another organisation verify permission? | [Cross-organisation mandates](https://github.com/oomny-nl/agent-mandaatbewijs) | Selective disclosure and the delay before revocation becomes visible |
+| Can a change in risk stop a write? | [Dynamic authorisation](https://github.com/oomny-nl/identity-dynamic) | OPA, OpenFGA, MCP |
+| Who inherits an agent after a transfer? | [Agent lifecycle](https://github.com/oomny-nl/agent-lifecycle) | SCIM, OpenFGA |
+| Can a mandate cover just one case? | [Agent delegation](https://github.com/oomny-nl/agent-delegation) | Keycloak, OAuth, DPoP |
+| How can another organisation verify it? | [Proof of delegation](https://github.com/oomny-nl/agent-delegation-proof) | SD-JWT VC, status lists |
+| Which file may a job process? | [Workload identities](https://github.com/oomny-nl/identity-workloads) | Keycloak, OpenFGA |
+| Does access end when the task closes? | [Temporary access](https://github.com/oomny-nl/identity-temporary) | OPA, conditional tuples |
+| Can someone recover from a lost device? | [Passkeys](https://github.com/oomny-nl/identity-passkeys) | WebAuthn, Chromium |
+| Has the target actually removed access? | [Revocation checks](https://github.com/oomny-nl/identity-control) | SQLite, OpenFGA |
 
-Clone a repository and run `make demo` with Docker Compose. Use `make down` to remove its local lab.
-The default scenarios run without a paid model or cloud account.
+### Try the first case
 
-## About Oomny
+Use Git, Make and Docker Compose. The default scenarios need no cloud account or paid model.
 
-Michael Owen Meijer designs and implements identity systems and builds AI agents.
-The repositories document their assumptions, tests and limits.
+```sh
+git clone https://github.com/oomny-nl/identity-dynamic.git
+cd identity-dynamic
+make demo
+make test
+make down
+```
 
-[Oomny](https://www.oomny.nl) · [LinkedIn](https://www.linkedin.com/in/momeijer)
+Look for the refused write, then the single note after reassessment. Compare
+[local checks, simulations and vendor coverage](https://github.com/oomny-nl/identity-2027/blob/main/PLATFORMS.md).
+
+If you want to find a lab again, **star its repository**. To help improve it,
+[share a reproducible result](https://github.com/oomny-nl/.github/blob/main/CONTRIBUTING.md).
+
+Michael Owen Meijer builds identity systems and AI agents for government and cloud services.
+[LinkedIn](https://www.linkedin.com/in/momeijer) · [Report a security concern privately](https://github.com/oomny-nl/.github/blob/main/SECURITY.md)

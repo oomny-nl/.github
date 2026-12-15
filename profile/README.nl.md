@@ -1,58 +1,48 @@
-## Oomny B.V.
+# Wie mag namens jou handelen?
 
-[English](README.md)
+[Read in English](https://github.com/oomny-nl) · [Oomny](https://www.oomny.nl)
 
-**Federatieve toegang over organisatiegrenzen heen. Voor de overheid, en nu ook voor AI-agents.**
+Een medewerker vraagt een AI-assistent om een dossier bij te werken. De werkplek krijgt
+een risicomelding. De medewerker is nog ingelogd. **Mag de assistent de volgende notitie opslaan?**
 
-Michael Owen Meijer, senior identity-architect en AI-engineer voor overheid en cloud.
-Identity is de grens waar veilige AI begint.
+[![Een assistent probeert na een risicomelding een notitie op te slaan](https://raw.githubusercontent.com/oomny-nl/identity-dynamic/main/walkthrough.nl.gif)](https://github.com/oomny-nl/identity-dynamic/blob/main/README.nl.md)
 
-**Identity, in productie bij de overheid.** IAM sinds 2011, federaties sinds 2015: voor een grote
-bank, pensioenuitvoerders en de overheid, de laatste bijna acht jaar voor de vier grote gemeenten.
-Entra ID, Keycloak (API-toegang sinds oktober 2026 in productie), SAML en OIDC, SCIM, Conditional
-Access, PIM, ADFS, MIM, Terraform.
+[**Volg de negen stappen van de digitale gemeente →**](https://github.com/oomny-nl/identity-2027/blob/main/README.nl.md)
 
-**AI-engineering, als vakinhoud.** Agents met tool calling en MCP, RAG met vector search,
-evaluatie en guardrails. Python, LangGraph, LangChain, Azure AI Foundry, Azure OpenAI, Azure AI
-Search.
+Acht demo’s volgen een fictieve gemeente van indiensttreding tot vertrek.
+In de [voorbeeldrun](https://github.com/oomny-nl/identity-2027/blob/main/evidence/local.json)
+gaven vijf demo’s 19 keer toegang en weigerden die 18 keer. Drie agentprojecten voerden hun eigen controles uit.
 
-### De digitale gemeente
+### Begin met een vraag
 
-[Bekijk de acht demo’s](https://github.com/oomny-nl/identity-2027) in het Nederlands of Engels.
-In negen stappen volg je een medewerker, een agent en een rapporttaak tot aan uitdiensttreding.
-Je ziet ook het herstel van een passkey, tijdelijke toegang en het tijdsverschil tussen een
-intrekkingsbesluit en de weigering in het doelsysteem.
+| Wat wil je toetsen? | Bekijk de demo | Techniek |
+| --- | --- | --- |
+| Stopt een schrijfopdracht na een risicomelding? | [Dynamische autorisatie](https://github.com/oomny-nl/identity-dynamic/blob/main/README.nl.md) | OPA, OpenFGA, MCP |
+| Wat gebeurt er met een agent als de eigenaar van team wisselt? | [Levenscyclus van agents](https://github.com/oomny-nl/agent-lifecycle/blob/main/README.nl.md) | SCIM, OpenFGA |
+| Geldt een mandaat voor precies één dossier? | [Agentmandaat](https://github.com/oomny-nl/agent-delegation/blob/main/README.nl.md) | Keycloak, OAuth, DPoP |
+| Hoe controleert een andere organisatie het mandaat? | [Mandaatbewijs](https://github.com/oomny-nl/agent-delegation-proof/blob/main/README.nl.md) | SD-JWT VC, statuslijsten |
+| Welk bestand mag een taak verwerken? | [Machine-identiteiten](https://github.com/oomny-nl/identity-workloads/blob/main/README.nl.md) | Keycloak, OpenFGA |
+| Stopt toegang zodra de taak sluit? | [Tijdelijke toegang](https://github.com/oomny-nl/identity-temporary/blob/main/README.nl.md) | OPA, tijdsvoorwaarden |
+| Hoe herstel je toegang na verlies van een apparaat? | [Passkeys](https://github.com/oomny-nl/identity-passkeys/blob/main/README.nl.md) | WebAuthn, Chromium |
+| Is het recht echt weg in het doelsysteem? | [Intrekking controleren](https://github.com/oomny-nl/identity-control/blob/main/README.nl.md) | SQLite, OpenFGA |
 
-### AI-agents met een mandaat: begrensd, bewijsbaar, intrekbaar
+### Probeer de eerste casus
 
-Drie publieke demo's trekken dat identitywerk door naar AI-agents. Elke demo draait lokaal met
-`make demo`, zonder API-sleutels, en bewaakt zijn grenzen met tests tegen de echte keten.
+Gebruik Git, Make en Docker Compose. De standaardscenario’s werken zonder cloudaccount of betaald model.
 
-**Begrensd: [agent-mandaat](https://github.com/oomny-nl/agent-mandaat).** Een agent met een eigen
-identiteit krijgt per taak een mandaat van één medewerker, en per actie een token van 60 seconden
-voor één tool (OAuth 2.0 Token Exchange en DPoP op Keycloak). Een gekaapte agent komt niet buiten
-dat mandaat. Er is ook een Entra Agent ID-variant in Terraform, in een lab-tenant uitgerold en
-gemeten.
+```sh
+git clone https://github.com/oomny-nl/identity-dynamic.git
+cd identity-dynamic
+make demo LANGUAGE=nl
+make test
+make down
+```
 
-<a href="https://github.com/oomny-nl/agent-mandaat"><img src="https://raw.githubusercontent.com/oomny-nl/agent-mandaat/main/docs/beeld/demo.gif" alt="Demo agent-mandaat: toegestaan, buiten mandaat geweigerd, ingetrokken en noodstop" width="640"></a>
+Let op de geweigerde schrijfopdracht en de ene notitie na herbeoordeling. Bekijk
+[wat lokaal is getest, gesimuleerd en nog openstaat](https://github.com/oomny-nl/identity-2027/blob/main/PLATFORMS.nl.md).
 
-**Bewijsbaar: [agent-mandaatbewijs](https://github.com/oomny-nl/agent-mandaatbewijs).** Het
-mandaat als verifieerbare credential (SD-JWT VC met een statuslijst, de bouwstenen van de
-EUDI-wallet). Een register van een andere organisatie controleert het zonder account bij de
-gemeente en zonder navraag per aanroep.
+Wil je een demo later terugvinden? Geef die repository een **ster**. Help mee door een
+[reproduceerbaar resultaat te delen](https://github.com/oomny-nl/.github/blob/main/CONTRIBUTING.nl.md).
 
-<a href="https://github.com/oomny-nl/agent-mandaatbewijs"><img src="https://raw.githubusercontent.com/oomny-nl/agent-mandaatbewijs/main/docs/beeld/demo.gif" alt="Demo agent-mandaatbewijs: toegestaan, replay, intrekking, niet-vertrouwde uitgever en noodstop" width="640"></a>
-
-**Intrekbaar: [agent-levenscyclus](https://github.com/oomny-nl/agent-levenscyclus).**
-Joiner-mover-leaver en recertificering voor agents: provisioning via SCIM, altijd een menselijke
-eigenaar, autorisatie via OpenFGA. Vertrekt de eigenaar, dan wordt de agent bij zijn volgende
-actie geweigerd.
-
-<a href="https://github.com/oomny-nl/agent-levenscyclus"><img src="https://raw.githubusercontent.com/oomny-nl/agent-levenscyclus/main/docs/beeld/demo.gif" alt="Demo agent-levenscyclus: joiner, mover, leaver en verlopen agent" width="640"></a>
-
-Standpunten: agents verdienen dezelfde zorg als mensen · open source waar het kan · federatie boven
-synchronisatie · AI versnelt, identity begrenst.
-
-[www.oomny.nl](https://www.oomny.nl) · michael@oomny.nl ·
-[LinkedIn](https://www.linkedin.com/in/momeijer) · Den Haag, KvK 88737365 · beschikbaar per
-1 januari 2027
+Michael Owen Meijer bouwt identityoplossingen en AI-agents voor overheid en cloud.
+[LinkedIn](https://www.linkedin.com/in/momeijer) · [Vertrouwelijk melden](https://github.com/oomny-nl/.github/blob/main/SECURITY.md)
