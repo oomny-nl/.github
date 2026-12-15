@@ -17,10 +17,10 @@ records 19 grants and 18 refusals across five labs. Three agent projects run the
 
 | What do you need to verify? | Run the lab | Main components |
 | --- | --- | --- |
-| Can a change in risk stop a write? | [Dynamic authorisation](https://github.com/oomny-nl/identity-dynamic) | OPA, OpenFGA, MCP |
+| Can a change in risk stop a write? | [Dynamic authorization](https://github.com/oomny-nl/identity-dynamic) | OPA, OpenFGA, MCP |
 | Who inherits an agent after a transfer? | [Agent lifecycle](https://github.com/oomny-nl/agent-lifecycle) | SCIM, OpenFGA |
-| Can a mandate cover just one case? | [Agent delegation](https://github.com/oomny-nl/agent-delegation) | Keycloak, OAuth, DPoP |
-| How can another organisation verify it? | [Proof of delegation](https://github.com/oomny-nl/agent-delegation-proof) | SD-JWT VC, status lists |
+| Can an agent act on just one case? | [Agent delegation](https://github.com/oomny-nl/agent-delegation) | Keycloak, OAuth, DPoP |
+| How can another organization verify it? | [Proof of delegation](https://github.com/oomny-nl/agent-delegation-proof) | SD-JWT VC, status lists |
 | Which file may a job process? | [Workload identities](https://github.com/oomny-nl/identity-workloads) | Keycloak, OpenFGA |
 | Does access end when the task closes? | [Temporary access](https://github.com/oomny-nl/identity-temporary) | OPA, conditional tuples |
 | Can someone recover from a lost device? | [Passkeys](https://github.com/oomny-nl/identity-passkeys) | WebAuthn, Chromium |
