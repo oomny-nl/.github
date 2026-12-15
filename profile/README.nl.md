@@ -16,6 +16,13 @@ Access, PIM, ADFS, MIM, Terraform.
 evaluatie en guardrails. Python, LangGraph, LangChain, Azure AI Foundry, Azure OpenAI, Azure AI
 Search.
 
+### De digitale gemeente
+
+[Bekijk de acht demo’s](https://github.com/oomny-nl/identity-2027) in het Nederlands of Engels.
+In negen stappen volg je een medewerker, een agent en een rapporttaak tot aan uitdiensttreding.
+Je ziet ook het herstel van een passkey, tijdelijke toegang en het tijdsverschil tussen een
+intrekkingsbesluit en de weigering in het doelsysteem.
+
 ### AI-agents met een mandaat: begrensd, bewijsbaar, intrekbaar
 
 Drie publieke demo's trekken dat identitywerk door naar AI-agents. Elke demo draait lokaal met

@@ -5,6 +5,13 @@
 When an AI assistant opens a case, who authorised it? What changes if the caseworker moves to
 another team? These labs use synthetic municipal records to make each decision visible.
 
+## The digital municipality
+
+[Explore all eight labs](https://github.com/oomny-nl/identity-2027) in English or Dutch.
+The nine-step case follows a new employee, an agent and a reporting job from enrolment to
+offboarding. It also checks passkey recovery, temporary access and the time between a
+revocation decision and the target system's refusal.
+
 ## Run a case locally
 
 | Question | Working example | What to look for |
