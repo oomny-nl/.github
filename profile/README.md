@@ -1,49 +1,24 @@
-## Oomny B.V.
+# Identity engineering for public services and cloud platforms
 
-**Federatieve toegang over organisatiegrenzen heen. Voor de overheid, en nu ook voor AI-agents.**
+[Nederlands](README.nl.md)
 
-Michael Owen Meijer, senior identity-architect en AI-engineer voor overheid en cloud.
-Identity is de grens waar veilige AI begint.
+When an AI assistant opens a case, who authorised it? What changes if the caseworker moves to
+another team? These labs use synthetic municipal records to make each decision visible.
 
-**Identity, in productie bij de overheid.** IAM sinds 2011, federaties sinds 2015: voor een grote
-bank, pensioenuitvoerders en de overheid, de laatste bijna acht jaar voor de vier grote gemeenten.
-Entra ID, Keycloak (API-toegang sinds oktober 2026 in productie), SAML en OIDC, SCIM, Conditional
-Access, PIM, ADFS, MIM, Terraform.
+## Run a case locally
 
-**AI-engineering, als vakinhoud.** Agents met tool calling en MCP, RAG met vector search,
-evaluatie en guardrails. Python, LangGraph, LangChain, Azure AI Foundry, Azure OpenAI, Azure AI
-Search.
+| Question | Working example | What to look for |
+| --- | --- | --- |
+| Who can delegate a case? | [Agent delegation](https://github.com/oomny-nl/agent-mandaat) | A new decision for every tool call, with Keycloak, OAuth and MCP |
+| Who is responsible when a team changes? | [Agent lifecycle](https://github.com/oomny-nl/agent-levenscyclus) | SCIM changes, OpenFGA checks and the next request after departure |
+| How can another organisation verify permission? | [Cross-organisation mandates](https://github.com/oomny-nl/agent-mandaatbewijs) | Selective disclosure and the delay before revocation becomes visible |
 
-### AI-agents met een mandaat: begrensd, bewijsbaar, intrekbaar
+Clone a repository and run `make demo` with Docker Compose. Use `make down` to remove its local lab.
+The default scenarios run without a paid model or cloud account.
 
-Drie publieke demo's trekken dat identitywerk door naar AI-agents. Elke demo draait lokaal met
-`make demo`, zonder API-sleutels, en bewaakt zijn grenzen met tests tegen de echte keten.
+## About Oomny
 
-**Begrensd: [agent-mandaat](https://github.com/oomny-nl/agent-mandaat).** Een agent met een eigen
-identiteit krijgt per taak een mandaat van één medewerker, en per actie een token van 60 seconden
-voor één tool (OAuth 2.0 Token Exchange en DPoP op Keycloak). Een gekaapte agent komt niet buiten
-dat mandaat. Er is ook een Entra Agent ID-variant in Terraform, in een lab-tenant uitgerold en
-gemeten.
+Michael Owen Meijer designs and implements identity systems and builds AI agents.
+The repositories document their assumptions, tests and limits.
 
-<a href="https://github.com/oomny-nl/agent-mandaat"><img src="https://raw.githubusercontent.com/oomny-nl/agent-mandaat/main/docs/beeld/demo.gif" alt="Demo agent-mandaat: toegestaan, buiten mandaat geweigerd, ingetrokken en noodstop" width="640"></a>
-
-**Bewijsbaar: [agent-mandaatbewijs](https://github.com/oomny-nl/agent-mandaatbewijs).** Het
-mandaat als verifieerbare credential (SD-JWT VC met een statuslijst, de bouwstenen van de
-EUDI-wallet). Een register van een andere organisatie controleert het zonder account bij de
-gemeente en zonder navraag per aanroep.
-
-<a href="https://github.com/oomny-nl/agent-mandaatbewijs"><img src="https://raw.githubusercontent.com/oomny-nl/agent-mandaatbewijs/main/docs/beeld/demo.gif" alt="Demo agent-mandaatbewijs: toegestaan, replay, intrekking, niet-vertrouwde uitgever en noodstop" width="640"></a>
-
-**Intrekbaar: [agent-levenscyclus](https://github.com/oomny-nl/agent-levenscyclus).**
-Joiner-mover-leaver en recertificering voor agents: provisioning via SCIM, altijd een menselijke
-eigenaar, autorisatie via OpenFGA. Vertrekt de eigenaar, dan wordt de agent bij zijn volgende
-actie geweigerd.
-
-<a href="https://github.com/oomny-nl/agent-levenscyclus"><img src="https://raw.githubusercontent.com/oomny-nl/agent-levenscyclus/main/docs/beeld/demo.gif" alt="Demo agent-levenscyclus: joiner, mover, leaver en verlopen agent" width="640"></a>
-
-Standpunten: agents verdienen dezelfde zorg als mensen · open source waar het kan · federatie boven
-synchronisatie · AI versnelt, identity begrenst.
-
-[www.oomny.nl](https://www.oomny.nl) · michael@oomny.nl ·
-[LinkedIn](https://www.linkedin.com/in/momeijer) · Den Haag, KvK 88737365 · beschikbaar per
-1 januari 2027
+[Oomny](https://www.oomny.nl) · [LinkedIn](https://www.linkedin.com/in/momeijer)
