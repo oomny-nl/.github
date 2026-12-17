@@ -1,0 +1,531 @@
+{
+  "dateUtc": "2026-12-15",
+  "awsCloudTrail": {
+    "dateUtc": "2026-12-16",
+    "source": "CloudTrail Event History",
+    "match": "same role and GitHub provider, one exchange per job window",
+    "columns": [
+      "run",
+      "job",
+      "eventUtc",
+      "decision"
+    ],
+    "events": [
+      [
+        49875868044,
+        "approved / exchange",
+        "18:46:13",
+        "Issued"
+      ],
+      [
+        49875868044,
+        "direct",
+        "18:46:28",
+        "AccessDenied"
+      ],
+      [
+        49888351412,
+        "approved / exchange",
+        "19:45:48",
+        "Issued"
+      ],
+      [
+        49888351412,
+        "direct",
+        "20:02:07",
+        "AccessDenied"
+      ]
+    ]
+  },
+  "awsFederation": {
+    "dateUtc": "2026-12-16",
+    "mode": "live STS",
+    "repository": "oomny-nl/identity-workloads",
+    "revision": "e19c5ec68047befcae9eb00105e09e4346452f8c",
+    "run": 49875868044,
+    "reusableWorkflow": "GetCallerIdentity verified",
+    "directJob": "AccessDenied",
+    "requestedSeconds": 900,
+    "expiryMeasured": false,
+    "roleSimulation": {
+      "mode": "SimulatePrincipalPolicy",
+      "objects": [
+        "C-17.csv",
+        "C-18.csv"
+      ],
+      "actions": [
+        "s3:GetObject",
+        "s3:PutObject",
+        "s3:DeleteObject"
+      ],
+      "explicitDenials": 6,
+      "s3Requests": 0
+    }
+  },
+  "awsIam": {
+    "mode": "simulate-custom-policy",
+    "cli": "2.44.0",
+    "storageRead": false,
+    "cases": [
+      [
+        "before",
+        "implicitDeny",
+        "implicitDeny"
+      ],
+      [
+        "start",
+        "allowed",
+        "implicitDeny"
+      ],
+      [
+        "active",
+        "allowed",
+        "implicitDeny"
+      ],
+      [
+        "blocked",
+        "explicitDeny",
+        "implicitDeny"
+      ],
+      [
+        "end",
+        "implicitDeny",
+        "implicitDeny"
+      ]
+    ],
+    "columns": [
+      "case",
+      "C-17.csv",
+      "C-18.csv"
+    ]
+  },
+  "awsS3Windows": {
+    "dateUtc": "2026-12-17",
+    "mode": "live",
+    "revision": "6a66a2e5e59c6bfaa7afe80053f9faee3558d035",
+    "run": 50058669772,
+    "cli": "2.42.5",
+    "region": "eu-north-1",
+    "sessionStartedUtc": "13:00:35",
+    "sessionSeconds": 900,
+    "expiryUtc": "13:01:48",
+    "nextWindowUtc": "13:02:48",
+    "policyRemovalAcceptedUtc": "13:03:54",
+    "fallbackExpiryUtc": "13:15:08",
+    "observations": [
+      {
+        "utc": "13:00:38",
+        "C-17": "verified",
+        "C-18": "AccessDenied"
+      },
+      {
+        "utc": "13:02:00",
+        "C-17": "AccessDenied",
+        "C-18": "AccessDenied"
+      },
+      {
+        "utc": "13:03:10",
+        "C-17": "verified",
+        "C-18": "AccessDenied"
+      },
+      {
+        "utc": "13:04:30",
+        "C-17": "AccessDenied",
+        "C-18": "AccessDenied"
+      }
+    ],
+    "cleanupVerified": true
+  },
+  "awsSessionExpiry": {
+    "dateUtc": "2026-12-16",
+    "mode": "live STS",
+    "repository": "oomny-nl/identity-workloads",
+    "revision": "2198a6e8fc46dd4478dced9ed7d91b5069f9ac97",
+    "run": 49888351412,
+    "requestedSeconds": 900,
+    "acceptedUtc": "19:59:49.062012",
+    "expirationUtc": "20:00:48",
+    "rejectedUtc": "20:01:49.080720",
+    "reason": "ExpiredToken",
+    "directJob": "AccessDenied",
+    "s3Requests": 0
+  },
+  "azureBlobWindows": {
+    "dateUtc": "2026-12-17",
+    "mode": "live",
+    "revision": "312ad7533dcdada06dc95d6ce3dcfaadb01b206d",
+    "run": 50048553343,
+    "attempt": 1,
+    "singleStorageToken": true,
+    "expiryUtc": "12:06:39",
+    "nextWindowUtc": "12:07:39",
+    "roleRemovalAcceptedUtc": "12:08:48",
+    "fallbackExpiryUtc": "12:21:39",
+    "observations": [
+      {
+        "utc": "12:04:50",
+        "C-17": 200,
+        "C-18": 403
+      },
+      {
+        "utc": "12:06:50",
+        "C-17": 403,
+        "C-18": 403
+      },
+      {
+        "utc": "12:07:59",
+        "C-17": 200,
+        "C-18": 403
+      },
+      {
+        "utc": "12:09:52",
+        "C-17": 403,
+        "C-18": 403
+      }
+    ]
+  },
+  "azureReader": {
+    "dateUtc": "2026-12-17",
+    "mode": "live ARM resource group read",
+    "accounts": 2,
+    "people": 1,
+    "baseline": [
+      "10:27:53",
+      403
+    ],
+    "columns": [
+      "pending",
+      "afterApproval",
+      "firstAllow",
+      "lastAllow",
+      "firstDeny"
+    ],
+    "expiry": {
+      "approvedUtc": "10:31:49.126",
+      "scheduledEndUtc": "10:37:49.793",
+      "samples": [
+        [
+          "10:31:47",
+          403
+        ],
+        [
+          "10:31:50",
+          403
+        ],
+        [
+          "10:31:59",
+          200
+        ],
+        [
+          "10:37:38",
+          200
+        ],
+        [
+          "10:37:51",
+          403
+        ]
+      ]
+    },
+    "early": {
+      "approvedUtc": "10:43:22.211",
+      "scheduledEndUtc": "11:08:22.877",
+      "deactivationRequestedUtc": "10:48:59",
+      "samples": [
+        [
+          "10:43:20",
+          403
+        ],
+        [
+          "10:43:23",
+          403
+        ],
+        [
+          "10:43:32",
+          200
+        ],
+        [
+          "10:48:59",
+          200
+        ],
+        [
+          "10:49:12",
+          403
+        ]
+      ]
+    },
+    "eligibilityRemoved": true,
+    "policyRestored": true,
+    "groupDeletionVerifiedUtc": "10:51:47"
+  },
+  "conditionalAccess": {
+    "mode": "What If, report-only",
+    "applies": {
+      "low": false,
+      "medium": false,
+      "high": true
+    },
+    "liveSignInBlocked": false,
+    "writeDenialDemonstrated": false,
+    "testPolicyRemoved": true
+  },
+  "entraPim": {
+    "mode": "live group membership",
+    "independentHumanReview": false,
+    "testGroupDeleted": true,
+    "secondsAfterExpiry": {
+      "lastPresent": 8.9,
+      "firstAbsent": 13.1
+    },
+    "secondsAfterRemovalRequest": {
+      "lastPresent": 10.5,
+      "firstAbsent": 13.6
+    },
+    "auditComparison": {
+      "eventDateUtc": "2026-12-15",
+      "reviewDateUtc": "2026-12-16",
+      "unit": "seconds",
+      "columns": [
+        "directoryRemoved",
+        "pimFinished",
+        "lastPositiveSent",
+        "firstNegativeReceived"
+      ],
+      "expiry": [
+        0.986,
+        6.227,
+        8.773,
+        13.094
+      ],
+      "earlyEnd": [
+        1.521,
+        7.002,
+        10.315,
+        13.613
+      ]
+    }
+  },
+  "googleStorage": {
+    "mode": "live",
+    "sdk": "594.0.1",
+    "repository": "oomny-nl/identity-workloads",
+    "revision": "f5a9a25f9bd231dfd5c64b52fe1aac7eac118f79",
+    "run": 49675415971,
+    "attempt": 1,
+    "federation": "verified",
+    "C-17.csv": "byte match",
+    "C-18.csv": "HTTP 403",
+    "grantRemoved": true,
+    "bucketDeleted": true,
+    "billingUnlinked": true
+  },
+  "googleStorageWindows": {
+    "dateUtc": "2026-12-17",
+    "mode": "live, one federated token",
+    "repository": "oomny-nl/identity-workloads",
+    "revision": "ee49ef06c3d897261bf57318762b8a5265ae0d5b",
+    "run": 50035754078,
+    "attempt": 1,
+    "columns": [
+      "utc",
+      "state",
+      "C-17.csv",
+      "C-18.csv"
+    ],
+    "samples": [
+      [
+        "10:51:54",
+        "initial",
+        200,
+        403
+      ],
+      [
+        "10:55:21",
+        "expired",
+        403,
+        403
+      ],
+      [
+        "10:56:20",
+        "renewed",
+        200,
+        403
+      ],
+      [
+        "10:58:55",
+        "removed",
+        403,
+        403
+      ]
+    ],
+    "firstDeadlineUtc": "10:55:08",
+    "secondWindowStartUtc": "10:56:08",
+    "removalRequestedUtc": "10:57:08",
+    "removalVerifiedUtc": "10:57:12",
+    "ownerReadBeforeAndAfter": true,
+    "temporarySecretRemoved": true,
+    "bucketDeleted": true,
+    "billingUnlinkedUtc": "10:59:23"
+  },
+  "googleTokenExpiry": {
+    "dateUtc": "2026-12-16",
+    "mode": "live IAM",
+    "sdk": "594.0.1",
+    "repository": "oomny-nl/identity-workloads",
+    "revision": "71daf103b0d27aa0091b9e6617f757bb2c2de81e",
+    "run": 49884109734,
+    "requestedSeconds": 600,
+    "acceptedUtc": "19:25:30.831240",
+    "acceptedStatus": 200,
+    "rejectedUtc": "19:36:30.967304",
+    "rejectedStatus": 401,
+    "reason": "ACCESS_TOKEN_EXPIRED",
+    "storageRequests": 0
+  },
+  "identityProtection": {
+    "mode": "Graph v1.0 delegated read",
+    "sdk": "2.34.0",
+    "activeP2Assignments": 2,
+    "followUpRequests": 6,
+    "http403WithLicenceMessage": 6,
+    "listRecheck": {
+      "dateUtc": "2026-12-16",
+      "query": "$top=1&$select=id",
+      "riskyUsers": {
+        "httpStatus": 200,
+        "validList": true,
+        "durationMs": 634
+      },
+      "riskDetections": {
+        "httpStatus": 200,
+        "validList": true,
+        "durationMs": 73
+      }
+    },
+    "filteredRecheck": {
+      "dateUtc": "2026-12-16",
+      "client": "Microsoft Graph Command Line Tools",
+      "callerVerified": true,
+      "columns": [
+        "query",
+        "httpStatus",
+        "pageCount",
+        "durationMs"
+      ],
+      "rows": [
+        [
+          "riskyUsers",
+          200,
+          0,
+          271
+        ],
+        [
+          "riskyUsersAtRisk",
+          200,
+          0,
+          70
+        ],
+        [
+          "riskDetections",
+          200,
+          0,
+          53
+        ],
+        [
+          "riskDetectionsAtRisk",
+          200,
+          0,
+          50
+        ],
+        [
+          "userA",
+          404,
+          null,
+          43
+        ],
+        [
+          "userAById",
+          200,
+          0,
+          49
+        ],
+        [
+          "userB",
+          404,
+          null,
+          120
+        ],
+        [
+          "userBById",
+          200,
+          0,
+          45
+        ]
+      ],
+      "morePages": false,
+      "licenceErrors": 0,
+      "missingScopeErrors": 0
+    }
+  },
+  "oktaAdaptiveMfa": {
+    "dateUtc": "2026-12-17",
+    "mode": "live Okta Integrator Free Plan",
+    "adminConsoleVersion": "2026.50.1 E",
+    "assignedUsers": 1,
+    "assignedGroups": 0,
+    "globalPolicyChanged": false,
+    "client": "native",
+    "pkce": "S256",
+    "columns": [
+      "timeUtc",
+      "risk",
+      "ruleCondition",
+      "matchedRule",
+      "decision"
+    ],
+    "evaluations": [
+      [
+        "07:55:06",
+        "HIGH",
+        "LOW",
+        "catch-all",
+        "ALLOW"
+      ],
+      [
+        "07:59:37",
+        "HIGH",
+        "HIGH",
+        "fresh phishing-resistant MFA",
+        "CHALLENGE"
+      ]
+    ],
+    "verification": {
+      "timeUtc": "08:00:39",
+      "type": "WebAuthn",
+      "result": "SUCCESS",
+      "authnRequestMatched": true,
+      "externalSessionMatched": true,
+      "rootSessionMatched": true
+    },
+    "formPostCallbacksRejected": 2,
+    "queryCallback": {
+      "timeUtc": "08:11:00",
+      "pkce": "S256",
+      "signedIdToken": true,
+      "mfaClaim": true
+    },
+    "testAppRemoved": true,
+    "testPolicyRemoved": true,
+    "remainingAppSignInPolicies": 5,
+    "midSessionRiskChangeTested": false
+  },
+  "oktaPolicyRead": {
+    "dateUtc": "2026-12-16",
+    "mode": "live service app",
+    "sdk": "3.4.6",
+    "globalPolicy": 200,
+    "signOnRule": 200,
+    "individualReadsMatchedLists": true,
+    "applicationPolicyQuery": 403,
+    "adaptiveMfaEnforcementTested": false
+  }
+}

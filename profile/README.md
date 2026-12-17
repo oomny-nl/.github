@@ -7,26 +7,22 @@
 
 A caseworker gives an AI assistant access to a file. Then the device risk changes. **Can the assistant still save a note?**
 
-[**Follow the nine steps of the digital municipality**](https://github.com/oomny-nl/identity-2027) · [Watch the case demo · 64 s](https://github.com/oomny-nl/identity-2027/blob/main/walkthroughs/identity-dynamic.en.mp4)
+**[Watch the case demo · 64 s](https://github.com/oomny-nl/identity-dynamic/blob/main/walkthroughs/identity-dynamic.en.mp4)** · [Read the transcript](https://github.com/oomny-nl/identity-dynamic/blob/main/walkthroughs/identity-dynamic.en.md) · [Compare cloud results](https://github.com/oomny-nl/.github/blob/main/RESULTS.md)
 
 [![An AI assistant tries to save a case note after a risk change](https://raw.githubusercontent.com/oomny-nl/identity-dynamic/main/walkthrough.en.gif)](https://github.com/oomny-nl/identity-dynamic)
 
-Eight labs follow a fictional public service from a new hire's first day to their last.
-The [sample run](https://github.com/oomny-nl/identity-2027/blob/main/evidence/local.json)
-records 19 grants and 18 refusals across five labs. Three agent projects run their own checks.
+In the fictional municipality of Lindevoort, the counter stays at **zero notes** until a caseworker reviews the device. The assistant can then save one note. When the caseworker leaves, the counter stays at one.
 
-## Questions about access
+## Six labs you can run
 
-| What do you need to verify? | Run the lab | Main components |
-| --- | --- | --- |
-| Can a change in risk stop a write? | [Dynamic authorization](https://github.com/oomny-nl/identity-dynamic) | OPA, OpenFGA, MCP |
-| Who inherits an agent after a transfer? | [Agent lifecycle](https://github.com/oomny-nl/agent-lifecycle) | SCIM, OpenFGA |
-| Can an agent act on just one case? | [Agent delegation](https://github.com/oomny-nl/agent-delegation) | Keycloak, OAuth, DPoP |
-| How can another organization verify it? | [Proof of delegation](https://github.com/oomny-nl/agent-delegation-proof) | SD-JWT VC, status lists |
-| Which file may a job process? | [Workload identities](https://github.com/oomny-nl/identity-workloads) | Keycloak, OpenFGA |
-| Does access end when the task closes? | [Temporary access](https://github.com/oomny-nl/identity-temporary) | OPA, conditional tuples |
-| Can someone recover from a lost device? | [Passkeys](https://github.com/oomny-nl/identity-passkeys) | WebAuthn, Chromium |
-| Has the target actually removed access? | [Revocation checks](https://github.com/oomny-nl/identity-control) | SQLite, OpenFGA |
+| Lab | What can you verify? |
+| --- | --- |
+| [Dynamic authorization](https://github.com/oomny-nl/identity-dynamic) | Can a change in risk stop a write? |
+| [Agent lifecycle](https://github.com/oomny-nl/agent-lifecycle) | Who inherits an agent after a transfer? |
+| [Agent delegation](https://github.com/oomny-nl/agent-delegation) | Can an agent act on just one case? |
+| [Proof of delegation](https://github.com/oomny-nl/agent-delegation-proof) | How can another organization verify it? |
+| [Workload identities](https://github.com/oomny-nl/identity-workloads) | Which file may a job process? |
+| [Temporary access](https://github.com/oomny-nl/identity-temporary) | Does access end when the task closes? |
 
 ## Try the first case
 
@@ -40,8 +36,7 @@ make test
 make down
 ```
 
-Look for the refused write, then the single note after reassessment. Compare
-[local checks, simulations and vendor coverage](https://github.com/oomny-nl/identity-2027/blob/main/PLATFORMS.md).
+Run `make desk` to try the [interactive case desk](https://github.com/oomny-nl/identity-dynamic) on your machine. All records are synthetic.
 
 If you want to find a lab again, **star its repository**. To help improve it,
 [share a reproducible result](https://github.com/oomny-nl/.github/blob/main/CONTRIBUTING.md).

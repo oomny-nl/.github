@@ -7,26 +7,22 @@
 
 Een medewerker geeft een AI-assistent toegang tot een dossier. Dan verandert het risico van de werkplek. **Mag de assistent nog een notitie opslaan?**
 
-[**Volg de negen stappen van de digitale gemeente**](https://github.com/oomny-nl/identity-2027/blob/main/README.nl.md) · [Bekijk de dossierdemo · 64 s](https://github.com/oomny-nl/identity-2027/blob/main/walkthroughs/identity-dynamic.nl.mp4)
+**[Bekijk de dossierdemo · 64 s](https://github.com/oomny-nl/identity-dynamic/blob/main/walkthroughs/identity-dynamic.nl.mp4)** · [Lees de stappen](https://github.com/oomny-nl/identity-dynamic/blob/main/walkthroughs/identity-dynamic.nl.md) · [Vergelijk de cloudproeven](https://github.com/oomny-nl/.github/blob/main/RESULTS.nl.md)
 
 [![Een assistent probeert na een risicomelding een notitie op te slaan](https://raw.githubusercontent.com/oomny-nl/identity-dynamic/main/walkthrough.nl.gif)](https://github.com/oomny-nl/identity-dynamic/blob/main/README.nl.md)
 
-Acht demo’s volgen een medewerker van de fictieve gemeente Lindevoort, van de eerste werkdag tot uitdiensttreding.
-In de [voorbeeldrun](https://github.com/oomny-nl/identity-2027/blob/main/evidence/local.json)
-gaven vijf demo’s 19 keer toegang en weigerden die 18 keer. Drie agentprojecten voerden hun eigen controles uit.
+In de fictieve gemeente Lindevoort blijft de teller op **nul notities** staan tot de werkplek opnieuw is beoordeeld. Daarna mag de assistent één notitie opslaan. Als de medewerker uit dienst gaat, blijft de teller op één.
 
-## Vragen over toegang
+## Zes demo’s om zelf te draaien
 
-| Wat wil je toetsen? | Bekijk de demo | Techniek |
-| --- | --- | --- |
-| Stopt een schrijfopdracht na een risicomelding? | [Dynamische autorisatie](https://github.com/oomny-nl/identity-dynamic/blob/main/README.nl.md) | OPA, OpenFGA, MCP |
-| Wat gebeurt er met een agent als de eigenaar van team wisselt? | [Levenscyclus van agents](https://github.com/oomny-nl/agent-lifecycle/blob/main/README.nl.md) | SCIM, OpenFGA |
-| Geldt een mandaat voor precies één dossier? | [Agentmandaat](https://github.com/oomny-nl/agent-delegation/blob/main/README.nl.md) | Keycloak, OAuth, DPoP |
-| Hoe controleert een andere organisatie het mandaat? | [Mandaatbewijs](https://github.com/oomny-nl/agent-delegation-proof/blob/main/README.nl.md) | SD-JWT VC, statuslijsten |
-| Welk bestand mag een taak verwerken? | [Machine-identiteiten](https://github.com/oomny-nl/identity-workloads/blob/main/README.nl.md) | Keycloak, OpenFGA |
-| Stopt toegang zodra de taak sluit? | [Tijdelijke toegang](https://github.com/oomny-nl/identity-temporary/blob/main/README.nl.md) | OPA, tijdsvoorwaarden |
-| Hoe herstel je toegang na verlies van een apparaat? | [Passkeys](https://github.com/oomny-nl/identity-passkeys/blob/main/README.nl.md) | WebAuthn, Chromium |
-| Is het recht echt weg in het doelsysteem? | [Intrekking controleren](https://github.com/oomny-nl/identity-control/blob/main/README.nl.md) | SQLite, OpenFGA |
+| Demo | Wat controleer je? |
+| --- | --- |
+| [Dynamische autorisatie](https://github.com/oomny-nl/identity-dynamic/blob/main/README.nl.md) | Stopt een schrijfopdracht na een risicomelding? |
+| [Levenscyclus van agents](https://github.com/oomny-nl/agent-lifecycle/blob/main/README.nl.md) | Wat gebeurt er met een agent als de eigenaar van team wisselt? |
+| [Agentmandaat](https://github.com/oomny-nl/agent-delegation/blob/main/README.nl.md) | Geldt een mandaat voor precies één dossier? |
+| [Mandaatbewijs](https://github.com/oomny-nl/agent-delegation-proof/blob/main/README.nl.md) | Hoe controleert een andere organisatie het mandaat? |
+| [Machine-identiteiten](https://github.com/oomny-nl/identity-workloads/blob/main/README.nl.md) | Welk bestand mag een taak verwerken? |
+| [Tijdelijke toegang](https://github.com/oomny-nl/identity-temporary/blob/main/README.nl.md) | Stopt toegang zodra de taak sluit? |
 
 ## Probeer de eerste casus
 
@@ -40,8 +36,7 @@ make test
 make down
 ```
 
-Let op de geweigerde schrijfopdracht en de ene notitie na herbeoordeling. Bekijk
-[wat lokaal is getest, gesimuleerd en nog openstaat](https://github.com/oomny-nl/identity-2027/blob/main/PLATFORMS.nl.md).
+Start `make desk` en open [het Nederlandse dossier](http://127.0.0.1:8787/#nl) op je eigen computer. Alle gegevens zijn fictief.
 
 Wil je een demo later terugvinden? Geef die repository een **ster**. Help mee door een
 [reproduceerbaar resultaat te delen](https://github.com/oomny-nl/.github/blob/main/CONTRIBUTING.nl.md).
