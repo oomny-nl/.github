@@ -15,6 +15,8 @@ Test what an AI agent, a workload or an administrator can do on someone else’s
 | [Workload identities](https://github.com/oomny-nl/identity-workloads) | Which file may a job process? |
 | [Temporary access](https://github.com/oomny-nl/identity-temporary) | Does access end when the task closes? |
 
+[Read all six transcripts](https://github.com/oomny-nl/.github/blob/main/ACCESSIBILITY.md)
+
 ## Try the case desk
 
 A caseworker in the fictional municipality of Lindevoort gives an AI assistant access to a file. The device risk changes mid-task. **Can the assistant still save a note?**

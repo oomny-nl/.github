@@ -15,6 +15,8 @@ Hoe controleer je wat een AI-agent, achtergrondtaak of beheerder mag doen? Draai
 | [Machine-identiteiten](https://github.com/oomny-nl/identity-workloads/blob/main/README.nl.md) | Welk bestand mag een taak verwerken? |
 | [Tijdelijke toegang](https://github.com/oomny-nl/identity-temporary/blob/main/README.nl.md) | Stopt toegang zodra de taak sluit? |
 
+[Lees alle zes demo’s stap voor stap](https://github.com/oomny-nl/.github/blob/main/ACCESSIBILITY.md#nederlands)
+
 ## Probeer de dossierdemo
 
 Een medewerker van de fictieve gemeente Lindevoort geeft een AI-assistent toegang tot een dossier. De werkplek krijgt tijdens de opdracht een hoger risico. **Mag de assistent nog een notitie opslaan?**

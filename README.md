@@ -12,5 +12,6 @@ All cases use synthetic data.
 | English | Nederlands |
 | --- | --- |
 | [Compare results from Microsoft, Okta, AWS and Google](RESULTS.md) | [Vergelijk de resultaten van Microsoft, Okta, AWS en Google](RESULTS.nl.md) |
+| [Read the six demos step by step](ACCESSIBILITY.md) | [Lees de zes demo’s stap voor stap](ACCESSIBILITY.md#nederlands) |
 | [Reproduce a result or contribute](CONTRIBUTING.md) | [Een resultaat controleren of bijdragen](CONTRIBUTING.nl.md) |
 | [Report a vulnerability privately](SECURITY.md) | [Een kwetsbaarheid vertrouwelijk melden](SECURITY.md) |
