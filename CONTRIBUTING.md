@@ -1,6 +1,6 @@
 # Contributing to Oomny
 
-[Nederlands](CONTRIBUTING.nl.md)
+[Nederlands](CONTRIBUTING.nl.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Support](SUPPORT.md)
 
 Use the issue tracker of the lab you tried. English and Dutch are equally welcome.
 For a security concern, follow the [private reporting instructions](SECURITY.md).

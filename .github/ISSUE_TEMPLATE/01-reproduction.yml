@@ -1,0 +1,36 @@
+---
+name: Report a problem / Probleem melden
+description: Help us reproduce a failure in code or documentation.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        English and Dutch are welcome. Nederlands is welkom.
+        Use synthetic data only. Gebruik alleen fictieve gegevens.
+        Never post credentials, customer data, tenant IDs or raw logs.
+        [Private security contact](https://github.com/oomny-nl/.github/blob/main/SECURITY.md).
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce / Stappen om te herhalen
+      description: Which command or page did you start with?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result / Verwachte uitkomst
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: Actual result / Werkelijke uitkomst
+      description: Give the decision or error code without private details.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Version and environment / Versie en omgeving
+      description: Include the commit, OS and Docker Compose version if relevant.

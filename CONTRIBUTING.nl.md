@@ -1,6 +1,6 @@
 # Bijdragen aan Oomny
 
-[English](CONTRIBUTING.md)
+[English](CONTRIBUTING.md) · [Gedragscode](CODE_OF_CONDUCT.md#gedragscode) · [Hulp](SUPPORT.md)
 
 Open een issue bij de demo die je hebt geprobeerd. Nederlands en Engels zijn beide welkom.
 Volg voor een beveiligingsmelding de [vertrouwelijke meldroute](SECURITY.md).

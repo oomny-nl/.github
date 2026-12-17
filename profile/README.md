@@ -1,17 +1,8 @@
-![Lindevoort · The digital municipality](https://raw.githubusercontent.com/oomny-nl/.github/main/profile/assets/cover.en.svg)
-![AI illustration of a caseworker at a municipal service desk](https://raw.githubusercontent.com/oomny-nl/.github/main/profile/assets/office.jpg)
+# Open-source identity and access labs
 
-# Who can act on a caseworker’s behalf?
+[Nederlands](https://github.com/oomny-nl/.github/blob/main/profile/README.nl.md) · [Cloud results](https://github.com/oomny-nl/.github/blob/main/RESULTS.md) · [Contributing](https://github.com/oomny-nl/.github/blob/main/CONTRIBUTING.md) · [Security](https://github.com/oomny-nl/.github/blob/main/SECURITY.md)
 
-[Lees in het Nederlands](https://github.com/oomny-nl/.github/blob/main/profile/README.nl.md)
-
-A caseworker gives an AI assistant access to a file. Then the device risk changes. **Can the assistant still save a note?**
-
-**[Watch the case demo · 64 s](https://github.com/oomny-nl/identity-dynamic/blob/main/walkthroughs/identity-dynamic.en.mp4)** · [Read the transcript](https://github.com/oomny-nl/identity-dynamic/blob/main/walkthroughs/identity-dynamic.en.md) · [Compare cloud results](https://github.com/oomny-nl/.github/blob/main/RESULTS.md)
-
-[![An AI assistant tries to save a case note after a risk change](https://raw.githubusercontent.com/oomny-nl/identity-dynamic/main/walkthrough.en.gif)](https://github.com/oomny-nl/identity-dynamic)
-
-In the fictional municipality of Lindevoort, the counter stays at **zero notes** until a caseworker reviews the device. The assistant can then save one note. When the caseworker leaves, the counter stays at one.
+Test what an AI agent, a workload or an administrator can do on someone else’s behalf. Each of the six labs includes runnable code, tests and a 64-second recording with synthetic data.
 
 ## Six labs you can run
 
@@ -24,7 +15,19 @@ In the fictional municipality of Lindevoort, the counter stays at **zero notes**
 | [Workload identities](https://github.com/oomny-nl/identity-workloads) | Which file may a job process? |
 | [Temporary access](https://github.com/oomny-nl/identity-temporary) | Does access end when the task closes? |
 
-## Try the first case
+## Try the case desk
+
+A caseworker in the fictional municipality of Lindevoort gives an AI assistant access to a file. The device risk changes mid-task. **Can the assistant still save a note?**
+
+![Lindevoort · The digital municipality](https://raw.githubusercontent.com/oomny-nl/.github/main/profile/assets/cover.en.svg)
+
+**[Watch the case demo · 64 s](https://github.com/oomny-nl/identity-dynamic/blob/main/walkthroughs/identity-dynamic.en.mp4)** · [Read the transcript](https://github.com/oomny-nl/identity-dynamic/blob/main/walkthroughs/identity-dynamic.en.md)
+
+[![An AI assistant tries to save a case note after a risk change](https://raw.githubusercontent.com/oomny-nl/identity-dynamic/main/walkthrough.en.gif)](https://github.com/oomny-nl/identity-dynamic)
+
+In the fictional municipality of Lindevoort, the counter stays at **zero notes** until a caseworker reviews the device. The assistant can then save one note. When the caseworker leaves, the counter stays at one.
+
+### Run locally
 
 Use Git, Make and Docker Compose. The default scenarios need no cloud account or paid model.
 
@@ -38,8 +41,8 @@ make down
 
 Run `make desk` to try the [interactive case desk](https://github.com/oomny-nl/identity-dynamic) on your machine. All records are synthetic.
 
-If you want to find a lab again, **star its repository**. To help improve it,
-[share a reproducible result](https://github.com/oomny-nl/.github/blob/main/CONTRIBUTING.md).
+## Get involved
 
-Michael Owen Meijer builds identity systems and AI agents for government and cloud services.
-[Oomny](https://www.oomny.nl) · [LinkedIn](https://www.linkedin.com/in/momeijer) · [Report a security concern privately](https://github.com/oomny-nl/.github/blob/main/SECURITY.md)
+Did a check give a different result? [Report it for the case desk](https://github.com/oomny-nl/identity-dynamic/issues/new/choose) or open an issue in the lab you ran. We welcome reports and pull requests in English and Dutch.
+
+[Code of conduct](https://github.com/oomny-nl/.github/blob/main/CODE_OF_CONDUCT.md) · [Support](https://github.com/oomny-nl/.github/blob/main/SUPPORT.md) · [Oomny](https://www.oomny.nl/en/)
