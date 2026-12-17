@@ -23,6 +23,8 @@ De cloudproeven toetsten afzonderlijk de aanmeldregels.
 | Identity Protection · live API-controle | Beide lijsten en vier gefilterde opvragen gaven HTTP 200 zonder records. | Een risicowijziging tijdens een echte sessie en de reactie van de applicatie daarop. |
 | Okta · live API-controle | De serviceapp kon het globale sessiebeleid en de regel lezen. De aanvraag voor applicatiebeleid gaf HTTP 403. | De leesrol geldt alleen voor het globale sessiebeleid. |
 | Okta Adaptive MFA · live | Bij hoog risico vroeg de appregel opnieuw om MFA. Okta verifieerde een passkey. | Een risicowijziging tijdens een actieve sessie. |
+| [Okta-passkeyherstel](https://github.com/oomny-nl/identity-passkeys/blob/main/README.nl.md) · live | Na het beëindigen van de herstelsessie gaf de nieuwe passkey van 1Password toegang tot het Okta-dashboard. | We hebben de oude passkey niet opnieuw aangeboden. |
+| [Microsoft Entra-herstel](https://github.com/oomny-nl/identity-passkeys/blob/main/README.nl.md) · live | De gebruiker registreerde met een Temporary Access Pass een vervangende passkey en meldde zich na intrekking opnieuw aan. | De gebruikte sleutel is niet te identificeren in het aanmeldlog. |
 
 ## Welke regel vroeg om een passkey?
 

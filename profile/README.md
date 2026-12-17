@@ -2,9 +2,9 @@
 
 [Nederlands](https://github.com/oomny-nl/.github/blob/main/profile/README.nl.md) · [Cloud results](https://github.com/oomny-nl/.github/blob/main/RESULTS.md) · [Contributing](https://github.com/oomny-nl/.github/blob/main/CONTRIBUTING.md) · [Security](https://github.com/oomny-nl/.github/blob/main/SECURITY.md)
 
-Test what an AI agent, a workload or an administrator can do on someone else’s behalf. Each of the six labs includes runnable code, tests and a 64-second recording with synthetic data.
+Test what an AI agent, a workload or an administrator can do on someone else’s behalf. Each of the seven labs includes runnable code, tests and a 64-second recording with synthetic data.
 
-## Six labs you can run
+## Seven labs you can run
 
 | Lab | What can you verify? |
 | --- | --- |
@@ -14,8 +14,9 @@ Test what an AI agent, a workload or an administrator can do on someone else’s
 | [Proof of delegation](https://github.com/oomny-nl/agent-delegation-proof) | How can another organization verify it? |
 | [Workload identities](https://github.com/oomny-nl/identity-workloads) | Which file may a job process? |
 | [Temporary access](https://github.com/oomny-nl/identity-temporary) | Does access end when the task closes? |
+| [Passkey recovery](https://github.com/oomny-nl/identity-passkeys) | Who can register a replacement after a device is lost? |
 
-[Read all six transcripts](https://github.com/oomny-nl/.github/blob/main/ACCESSIBILITY.md)
+[Read all seven transcripts](https://github.com/oomny-nl/.github/blob/main/ACCESSIBILITY.md)
 
 ## Try the case desk
 

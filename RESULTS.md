@@ -23,6 +23,8 @@ The cloud tests checked sign-in policies separately.
 | Identity Protection · live API reads | Both lists and four filtered queries returned HTTP 200 with no records. | A risk change during a live session and an application decision based on it. |
 | Okta · live API reads | The service app could read the global session policy and its rule. A query for application policies returned HTTP 403. | The role only covers the global session policy. |
 | Okta Adaptive MFA · live | At high risk, the app rule required fresh MFA. Okta verified a passkey. | A change of risk during an active session. |
+| [Okta passkey recovery](https://github.com/oomny-nl/identity-passkeys) · live | After we revoked the recovery session, the new 1Password passkey opened the Okta Dashboard. | We did not resubmit the old passkey. |
+| [Microsoft Entra recovery](https://github.com/oomny-nl/identity-passkeys) · live | The user enrolled a replacement with a Temporary Access Pass and signed in again after session revocation. | The sign-in log did not identify the specific key. |
 
 ## Which rule prompted for a passkey?
 
