@@ -2,9 +2,9 @@
 
 [Nederlands](https://github.com/oomny-nl/.github/blob/main/profile/README.nl.md) · [Cloud results](https://github.com/oomny-nl/.github/blob/main/RESULTS.md) · [Contributing](https://github.com/oomny-nl/.github/blob/main/CONTRIBUTING.md) · [Security](https://github.com/oomny-nl/.github/blob/main/SECURITY.md)
 
-Test what an AI agent, a workload or an administrator can do on someone else’s behalf. Each of the seven labs includes runnable code, tests and a 64-second recording with synthetic data.
+Test what an AI agent, a workload or an administrator can do on someone else’s behalf. Each of the ten labs includes runnable code and tests with synthetic data. Nine also have a 64-second recording.
 
-## Seven labs you can run
+## Ten labs you can run
 
 | Lab | What can you verify? |
 | --- | --- |
@@ -15,8 +15,11 @@ Test what an AI agent, a workload or an administrator can do on someone else’s
 | [Workload identities](https://github.com/oomny-nl/identity-workloads) | Which file may a job process? |
 | [Temporary access](https://github.com/oomny-nl/identity-temporary) | Does access end when the task closes? |
 | [Passkey recovery](https://github.com/oomny-nl/identity-passkeys) | Who can register a replacement after a device is lost? |
+| [Identity continuity](https://github.com/oomny-nl/identity-continuity) | Can staff keep working when Entra ID is unavailable? |
+| [Access reviews](https://github.com/oomny-nl/identity-control) | Does a revoked right still work? |
+| [Managed identities](https://github.com/oomny-nl/agent-authorization) | Who can become Owner through a pull request? |
 
-[Read all seven transcripts](https://github.com/oomny-nl/.github/blob/main/ACCESSIBILITY.md)
+[Read the nine transcripts](https://github.com/oomny-nl/.github/blob/main/ACCESSIBILITY.md)
 
 ## Try the case desk
 
