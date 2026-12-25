@@ -1,6 +1,6 @@
 # Help / Hulp
 
-[Read all seven demos without video](ACCESSIBILITY.md) · [Lees alle zeven demo’s zonder video](ACCESSIBILITY.md#nederlands)
+[Read nine demos without video](ACCESSIBILITY.md) · [Lees negen demo’s zonder video](ACCESSIBILITY.md#nederlands)
 
 For a failed demo, [describe the step and outcome](CONTRIBUTING.md) in the project's issues.
 For a security concern, use the [private channel](SECURITY.md).

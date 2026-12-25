@@ -2,9 +2,9 @@
 
 [English](https://github.com/oomny-nl) · [Cloudmetingen](https://github.com/oomny-nl/.github/blob/main/RESULTS.nl.md) · [Bijdragen](https://github.com/oomny-nl/.github/blob/main/CONTRIBUTING.nl.md) · [Beveiliging](https://github.com/oomny-nl/.github/blob/main/SECURITY.md)
 
-Hoe controleer je wat een AI-agent, achtergrondtaak of beheerder mag doen? Draai zeven IAM-proeven met fictieve gegevens. Elke demo bevat code, tests en een opname van 64 seconden.
+Hoe controleer je wat een AI-agent, achtergrondtaak of beheerder mag doen? Draai tien IAM-proeven met fictieve gegevens. Elke demo bevat code en tests. Bij negen hoort ook een opname van 64 seconden.
 
-## Zeven demo’s om zelf te draaien
+## Tien demo’s om zelf te draaien
 
 | Demo | Wat controleer je? |
 | --- | --- |
@@ -15,8 +15,11 @@ Hoe controleer je wat een AI-agent, achtergrondtaak of beheerder mag doen? Draai
 | [Machine-identiteiten](https://github.com/oomny-nl/identity-workloads/blob/main/README.nl.md) | Welk bestand mag een taak verwerken? |
 | [Tijdelijke toegang](https://github.com/oomny-nl/identity-temporary/blob/main/README.nl.md) | Stopt toegang zodra de taak sluit? |
 | [Passkeyherstel](https://github.com/oomny-nl/identity-passkeys/blob/main/README.nl.md) | Wie mag na verlies van een apparaat een nieuwe passkey registreren? |
+| [Doorwerken bij uitval](https://github.com/oomny-nl/identity-continuity/blob/main/README.nl.md) | Kunnen medewerkers doorwerken als Entra ID uitvalt? |
+| [Toegangscontrole](https://github.com/oomny-nl/identity-control/blob/main/README.nl.md) | Werkt een ingetrokken recht nog? |
+| [Managed identities](https://github.com/oomny-nl/agent-authorization/blob/main/README.nl.md) | Wie kan via een pull request Owner worden? |
 
-[Lees alle zeven demo’s stap voor stap](https://github.com/oomny-nl/.github/blob/main/ACCESSIBILITY.md#nederlands)
+[Lees negen demo’s stap voor stap](https://github.com/oomny-nl/.github/blob/main/ACCESSIBILITY.md#nederlands)
 
 ## Probeer de dossierdemo
 
